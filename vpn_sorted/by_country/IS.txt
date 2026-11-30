@@ -1,1 +1,1 @@
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@89.127.232.228:443?security=tls&sni=v2n4.11676767.xyz&fp=chrome&type=ws&path=%2Fresource%2Ftopics&host=v2n4.11676767.xyz#Sword-saint69
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@89.147.108.16:8443?&security=tls&fp=chrome&sni=v1n3.11676767.xyz&type=ws&headerType=none&host=v1n3.11676767.xyz&path=%2Fgo.php%2Fproducts#Sword-saint69
