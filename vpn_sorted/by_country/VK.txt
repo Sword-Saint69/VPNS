@@ -1,2 +1,1 @@
-vless://ddc27ad2-631e-4431-b380-0045547acef4@217.16.31.218:5003?type=grpc&security=tls&fp=firefox&sni=de1.frost-api.com&mode=gun&serviceName=media.playback.v1.SessionGateway#Sword-saint69
-vless://ddc27ad2-631e-4431-b380-0045547acef4@217.16.31.218:5003?type=grpc&security=tls&fp=firefox&sni=de1.frost-api.com&serviceName=media.playback.v1.SessionGateway#Sword-saint69
+vless://49a27fe8-ff12-4657-99f3-4a54f50de356@78.159.247.120:10331?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=mwnZ-zC18IHuJXaV__YovP-297yMZRAfXfX1RB81lyw&sid=97a3b22fec21e305&sni=api.vk.ru#Sword-saint69
