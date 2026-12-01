@@ -1,56 +1,255 @@
 {
-  "generated_at": "2026-12-01T02:29:11.414124+00:00",
+  "generated_at": "2026-12-01T21:26:14.330404+00:00",
   "total": 115,
   "ok": 74,
-  "revived": 40,
-  "still_failed": 1,
-  "revived_links": [
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/vless_configs.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/vmess_configs.txt",
-    "https://gitcdn.link/repo/mobinsamadir/ivpn-servers/main/tested_configs/iran_ultra.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/V2Ray-Config-By-EbraSha.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/4.txt",
-    "https://gitcdn.link/repo/femboyenjoy/free-vless-VPN/refs/heads/main/vless.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/8.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/3.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/ss_configs.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/5.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/2.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/6.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/ssr_configs.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/trojan_configs.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/9.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/10.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/14.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/13.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/7.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/17.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/1.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/19.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/20.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/23.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/11.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/25.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/24.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/26.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/27.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/12.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/15.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/16.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/22.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/30.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/28.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/18.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/29.txt",
-    "https://gitcdn.link/repo/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/trojan.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/21.txt"
-  ],
+  "revived": 0,
+  "still_failed": 41,
+  "revived_links": [],
   "still_failed_detail": [
     {
       "original": "https://github.com/mobinsamadir/ivpn-servers/raw/refs/heads/main/tested_configs/iran_passed.txt",
       "normalized": "https://github.com/mobinsamadir/ivpn-servers/raw/refs/heads/main/tested_configs/iran_passed.txt",
       "reason": "404 (all mirrors failed): HTTP 404: <!DOCTYPE html>\n<html\n  lang=\"en\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  data-a11y-animated-images=\"system\" data-a11y-link-underlines=\"true\"\n  data-css-f",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/ss_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/ss_configs.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://github.com/mobinsamadir/ivpn-servers/blob/main/tested_configs/iran_ultra.txt",
+      "normalized": "https://raw.githubusercontent.com/mobinsamadir/ivpn-servers/main/tested_configs/iran_ultra.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/ssr_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/ssr_configs.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/V2Ray-Config-By-EbraSha.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/V2Ray-Config-By-EbraSha.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vmess_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vmess_configs.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/trojan_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/trojan_configs.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/1.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/1.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/5.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/5.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/8.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/8.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/7.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/7.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/3.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/3.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/9.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/9.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/femboyenjoy/free-vless-VPN/refs/heads/main/vless.txt",
+      "normalized": "https://raw.githubusercontent.com/femboyenjoy/free-vless-VPN/refs/heads/main/vless.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/4.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/4.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/6.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/6.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/10.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/10.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/12.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/12.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/15.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/15.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/16.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/16.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/14.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/14.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vless_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vless_configs.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/18.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/18.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/13.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/13.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/17.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/17.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/20.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/20.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/28.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/28.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/24.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/24.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/26.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/26.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/22.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/22.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/23.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/23.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/27.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/27.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/25.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/25.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/29.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/29.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/2.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/2.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/30.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/30.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/trojan.txt",
+      "normalized": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/trojan.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/11.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/11.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/19.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/19.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
+      "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/21.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/21.txt",
+      "reason": "404 (all mirrors failed): HTTP 404: 404: Not Found",
       "http_status": 404
     }
   ]
