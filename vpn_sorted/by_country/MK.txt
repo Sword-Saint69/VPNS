@@ -1,1 +1,1 @@
-vless://9210aa8d-dd42-41c3-b7ca-e03828bd1760@138.124.252.231:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=tyumen.autorazbor.org&type=tcp#Sword-saint69
+vless://9210aa8d-dd42-41c3-b7ca-e03828bd1760@138.124.252.236:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179&sni=katalog-detalei-20261130.autorazbor.org#Sword-saint69

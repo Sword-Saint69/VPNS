@@ -1,1 +1,1 @@
-vless://8197b9b9-8945-460f-99c9-325ef8a8a7c3@186.122.177.79:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=pBEW9XYZQsXxjgt44pCQcxoEOe-B1CdxaTdTnL2QhAA&sid=a5d67406&sni=ar1.gofizz.in#Sword-saint69
+vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@131.255.6.88:443?sni=cj1-e06.pages.dev&type=ws&host=cj1-e06.pages.dev&path=/?ed=2560fp=random&security=tls#Sword-saint69

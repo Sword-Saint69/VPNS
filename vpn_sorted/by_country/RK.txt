@@ -1,2 +1,1 @@
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@51.222.12.127:445#Sword-saint69
-vless://a5b1d16b-719b-4bd6-9d7b-fe6d84607da9@188.114.98.0:443?security=tls&alpn=h2&encryption=none&fm={"tcp":[{"type":"fragment","settings":{"packets":"tlshello","length":"10-20","delay":"10-20"}},{"type":"fragment","settings":{"packets":"1-1","length":"1-3","delay":"5"}}]}&insecure=0&host=fortuna.masynbazar.ru&fp=unsafe&type=xhttp&allowInsecure=0&sni=fortuna.masynbazar.ru#Sword-saint69
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.111.38.72:19999#Sword-saint69
