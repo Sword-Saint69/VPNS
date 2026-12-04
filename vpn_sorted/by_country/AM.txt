@@ -1,2 +1,1 @@
-vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8449?encryption=none&fp=firefox&security=tls&serviceName=Arma2ra&sni=arma2ra.ru&type=grpc#Sword-saint69
-vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?encryption=none&fp=firefox&security=tls&serviceName=Arma2ra&sni=arma2ra.ru&type=grpc#Sword-saint69
+vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@88.218.92.157:8443?security=tls&fp=chrome&sni=v2n4.11676767.xyz&type=ws&headerType=none&host=v2n4.11676767.xyz&path=%2Fresource%2Ftopics&encryption=none#Sword-saint69

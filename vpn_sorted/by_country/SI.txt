@@ -1,1 +1,2 @@
-vless://7967bf59-57e3-4cde-9898-527b0fe60022@92.53.189.7:8443?security=tls&type=ws&path=%2Fdula%3FTelegram-WangCai2&host=speed.dulacloud.store&ed=2560&sni=speed.dulacloud.store&fp=chrome&encryption=none#Sword-saint69
+vless://3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07@xray-bzvhnc.cranl.net:443?&security=tls&fp=chrome&sni=xray-bzvhnc.cranl.net&type=ws&headerType=none&host=xray-bzvhnc.cranl.net&path=%2Fvless#Sword-saint69
+vless://3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07@xray-bzvhnc.cranl.net:443?&security=tls&fp=chrome&sni=xray-bzvhnc.cranl.net&type=ws&headerType=none&host=xray-bzvhnc.cranl.net&path=/vless#Sword-saint69
