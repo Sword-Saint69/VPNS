@@ -1,2 +1,2 @@
-vless://5af36049-9035-e0ff-2068-fe92987e5b17@adw.dovmav.ir:8080?security=reality&encryption=none&pbk=VWvCT973Kwpyvyv1Lt0OvobOQOl6I3QAPRHx4xheSis&headerType=none&fp=firefox&spx=/&type=tcp&flow=xtls-rprx-vision&sni=graphs.4cdn.de&sid=9aedd2b94769#Sword-saint69
-vless://65e6ce01-105c-4c53-b93e-2a3a9b7ab631@88.218.94.135:2053?mode=gun&security=reality&encryption=none&pbk=II3B4t8G_pXk56OuQO0x2UtXOU2WdazFfIElfnQCYGs&fp=chrome&type=grpc&serviceName=eclipse&sni=www.apple.com&sid=35f7730dd4269c5d#Sword-saint69
+vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?fp=edge&host=cf-1rm.pages.dev&path=%2Ffp%3Dchrome&security=tls&sni=cf-1rm.pages.dev&type=ws#Sword-saint69
+vless://5e610f80-fc6a-479d-8621-b672355b96a1@77.91.68.117:443?sni=cf-1rm.pages.dev&type=ws&host=cf-1rm.pages.dev&path=%2Ffp%3Dchromefp=safari&security=tls#Sword-saint69
