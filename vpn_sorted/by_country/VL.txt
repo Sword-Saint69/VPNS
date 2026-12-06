@@ -1,2 +1,1 @@
-vless://702d73b6-db80-436b-bd7f-69c820b24089@194.55.239.121:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=it.amplik.net&type=grpc#Sword-saint69
-vless://b0eae1c8-ad3e-42f3-9942-00c1a2d2d52b@188.225.36.32:10667?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&security=reality&sid=d94d3f6d21961589&sni=cdn370.whitenetwork.cloud&type=raw#Sword-saint69
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@136.234.9.9:443?security=reality&sni=c2a3fcg.de27.hopnode.icu&fp=firefox&pbk=l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s&sid=54a479e84023e8c0&type=grpc&serviceName=7b9452553f64#Sword-saint69
