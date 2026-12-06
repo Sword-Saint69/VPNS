@@ -1,2 +1,1 @@
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@88.218.92.157:8443?security=tls&fp=chrome&sni=v2n4.11676767.xyz&type=ws&headerType=none&host=v2n4.11676767.xyz&path=/resource/topics&encryption=none#Sword-saint69
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@88.218.92.157:8443?type=ws&security=tls&fp=firefox&sni=v2n4.11676767.xyz&host=v2n4.11676767.xyz#Sword-saint69
+vless://81e42505-526d-4a4f-863c-89f222a9c5b6@194.36.37.206:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=Phkz6QXNlkLU9k5oHL0iixjHnuLvxERtVdFQmGL13xc&security=reality&sid=02e2863821229dfc&sni=am-ufo.maxleshax.icu&type=tcp#Sword-saint69
