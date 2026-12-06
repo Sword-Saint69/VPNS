@@ -1,1 +1,1 @@
-hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#Sword-saint69
+hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@82.148.20.95:443?security=tls&sni=vpn.line.sdcsduhsdhfgsdf.ru#Sword-saint69

@@ -1,2 +1,2 @@
-vless://1a4ffbbd-3665-4f86-b042-ceabda851829@185.141.227.107:48002?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0MOg9pueCEfWFtWyApFIes43xBZSqrc1L3kbEQYOllY&security=reality&sid=5bc0f9a0d5fd2c7c&sni=quartzpine.hobbybroken.com&type=raw#Sword-saint69
-vless://de587e69-c294-4c6f-b529-0f40607b8838@185.86.145.214:12349?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s&security=reality&sid=c9f29eea&sni=ligastavok.ru&spx=%2F&type=raw#Sword-saint69
+vless://702d73b6-db80-436b-bd7f-69c820b24089@194.55.239.121:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&mode=gun&security=tls&serviceName=grpc&sni=it.amplik.net&type=grpc#Sword-saint69
+vless://b0eae1c8-ad3e-42f3-9942-00c1a2d2d52b@188.225.36.32:10667?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FRAR39JkMtmSLC1fsZxLehEittKBpdTlZqj0cf3k4Rc&security=reality&sid=d94d3f6d21961589&sni=cdn370.whitenetwork.cloud&type=raw#Sword-saint69
