@@ -1,1 +1,1 @@
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=&encryption=none&headerType=none&type=tcp#Sword-saint69
+vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&type=grpc&sni=it.nvidia.com&sid=8a0cce76#Sword-saint69
