@@ -1,2 +1,2 @@
-tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?security=tls&sni=quick2.634570.xyz&insecure=0&alpn=h3#Sword-saint69
-tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?alpn=h3&congestion_control=cubic&servername=quick2.634570.xyz&udp_relay_mode=native&udp=true&version=5#Sword-saint69
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.70.193:33556?security=tls&sni=quick2.634570.xyz&alpn=h3#Sword-saint69
+tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@quick2.634570.xyz:33556?sni=quick2.634570.xyz&alpn=h3&congestion_control=bbr#Sword-saint69

@@ -1,1 +1,1 @@
-vless://9fdec6be-b6b5-4f18-bac0-461cb7953ff0@2.27.26.142:443?encryption=none&type=tcp&security=reality&flow=xtls-rprx-vision&sni=aq-1.global-cdn.org&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&fp=firefox#Sword-saint69
+vless://cdfec011-66ee-4b1e-ace6-c8a73eced29b@2.27.26.145:443?flow=xtls-rprx-vision&security=reality&sni=aq-1.global-cdn.org&fp=firefox&pbk=HKkU-5UanGjWdmX8E-EGulXMk1BnidkFsVveyyOlTg8&sid=90f9d05bf95cb335&encryption=none&type=tcp#Sword-saint69

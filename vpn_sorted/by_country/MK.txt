@@ -1,1 +1,1 @@
-vless://9210aa8d-dd42-41c3-b7ca-e03828bd1760@138.124.252.236:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179&sni=katalog-detalei-20261130.autorazbor.org#Sword-saint69
+hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@153.52.146.11:443?alpn=h3&fp=firefox&sni=mk-hy2.static-s3.org#Sword-saint69
