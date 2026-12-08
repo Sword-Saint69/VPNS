@@ -1,1 +1,1 @@
-vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?security=reality&encryption=none&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&fp=chrome&type=grpc&sni=it.nvidia.com&sid=8a0cce76#Sword-saint69
+vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?security=reality&type=tcp&sni=www.amd.com&fp=chrome&flow=xtls-rprx-vision&sid=99d2b87fbd&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&encryption=none#Sword-saint69

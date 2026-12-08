@@ -1,1 +1,1 @@
-vless://97ab2e86-83c5-0a32-4914-5dbe1af97839@103.175.79.6:8443?encryption=none&pbk=92KJ-ibs1qTy8nODGrHTW8T0b_trG7McLYv8My9o2EE&security=reality&serviceName=TunService&sni=download.autodesk.com&type=grpc&fp=edge#Sword-saint69
+vless://f6bb696a-3ac7-400b-add3-2ddf22b57501@111.88.82.28:29460?security=tls&sni=fr-12.piggyviggy.com&fp=firefox&type=xhttp&path=%2Fapi%2Fv3%2Fconnect&mode=auto&encryption=none#Sword-saint69
