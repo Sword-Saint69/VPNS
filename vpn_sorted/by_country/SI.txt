@@ -1,3 +1,2 @@
 vless://3e0d1767-7d1b-49ca-80b1-134926d6aaac@wallweb-c24d-3e0d-2uwfg2.cranl.net:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-c24d-3e0d-2uwfg2.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-c24d-3e0d-2uwfg2.cranl.net#Sword-saint69
-vless://3f7a9c1e-5b2d-4e8a-9f3c-6d4b8a1e2f07@xray-bzvhnc.cranl.net:443?&security=tls&fp=chrome&sni=xray-bzvhnc.cranl.net&type=ws&headerType=none&host=xray-bzvhnc.cranl.net&path=/vless#Sword-saint69
 vless://69e67b28-2e41-4ded-b66e-5a1bba9d4cfd@wallweb-dd2e-69e6-ilg7rc.cranl.net:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-dd2e-69e6-ilg7rc.cranl.net&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-dd2e-69e6-ilg7rc.cranl.net#Sword-saint69

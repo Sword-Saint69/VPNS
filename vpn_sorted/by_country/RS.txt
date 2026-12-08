@@ -1,1 +1,4 @@
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?type=grpc&security=tls&fp=firefox&sni=static-7wpa.sagereef.org&serviceName=mobile.api.Event#Sword-saint69
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.39:443?type=grpc&security=tls&sni=store-s73x.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#Sword-saint69
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@store-s73x.sagereef.org:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=store-s73x.sagereef.org&type=grpc#Sword-saint69
 vless://b37be529-83c9-4851-a3cf-73d7d05bf308@45.130.125.76:8443?path=/&security=tls&encryption=none&insecure=0&host=drrfddgbv.turbooserver.net.tr&type=ws&allowInsecure=0&sni=drrfddgbv.turbooserver.net.tr#Sword-saint69
