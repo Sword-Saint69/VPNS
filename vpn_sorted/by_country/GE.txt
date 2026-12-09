@@ -1,1 +1,1 @@
-vless://3c60082a-1b2a-576b-b241-577e3913aaa6@finland.claudpath.com:8443?encryption=none&security=reality&sni=cdn8-68.cachemesh.top&fp=chrome&pbk=wKtWduFeuLfED3gUZo3KE4_EKlBTK7sNk3DXgRF7HSk&sid=172066e9&type=xhttp&mode=stream-one&path=/xhttp#Sword-saint69
+vless://743aa979-b073-4884-a4fb-a67ad7683d25@217.11.164.195:443?security=reality&sni=8cb1f8g.pl5.hopnode.icu&fp=firefox&pbk=rUieohAZhBAPoON4i4OIOZiJexdEZfQEIaq5uDc7nH0&sid=fc88b09e96dd89ad&type=grpc&serviceName=b5211231c2f7&packetEncoding=xudp&encryption=none#Sword-saint69
