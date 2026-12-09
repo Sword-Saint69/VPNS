@@ -1,4 +1,2 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Sword-saint69
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@13.143.185.101:443?security=tls&alpn=http/1.1&encryption=none&insecure=0&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=img.recipedaily.site#Sword-saint69
-vless://4dd8d557-dbe3-4c6f-a3ee-168da9a03d1b@45.135.235.255:443?encryption=none&fp=chrome&host=worker3.paneger955.workers.dev&path=/&security=tls&sni=worker3.paneger955.workers.dev&type=ws#Sword-saint69
-vless://536b3bb6-5c30-4db6-9036-eda873c01767@46.202.30.193:443?encryption=none&host=worker3.tacemor185.workers.dev&path=%2FPRqCczzbfWhvkKK6&security=tls&sni=worker3.tacemor185.workers.dev&type=ws&fp=edge#Sword-saint69
+vless://06285b43-b428-4512-9e49-715154406d4a@87.76.164.4:443?flow=xtls-rprx-vision&security=reality&sni=lv-outgress.cdn.msemse.ru&fp=firefox&pbk=tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE&sid=f88163fb9c4da491#Sword-saint69
+vless://06285b43-b428-4512-9e49-715154406d4a@lv-outgress.cdn.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE&security=reality&sid=f88163fb9c4da491&sni=lv-outgress.cdn.msemse.ru&type=tcp#Sword-saint69

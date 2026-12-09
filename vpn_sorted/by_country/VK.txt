@@ -1,1 +1,2 @@
-vless://49a27fe8-ff12-4657-99f3-4a54f50de356@78.159.247.120:10331?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=mwnZ-zC18IHuJXaV__YovP-297yMZRAfXfX1RB81lyw&sid=97a3b22fec21e305&sni=api.vk.ru#Sword-saint69
+vless://5788c099-b46c-470b-b984-11a31a67ac64@217.16.31.193:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=aHFq0S4UJBSUr5it5_mw4JN4sPG6lnHjdYXsWJVVdXk&sni=mxc.mtmajestic.space#Sword-saint69
+vless://5788c099-b46c-470b-b984-11a31a67ac64@217.16.31.193:52265?type=grpc&security=reality&fp=ios&pbk=1A6Rv3MjIbi_0B2WchTlrS2k2IkDw-UxmTuV6A6S3Ew&sni=www.bing.com&mode=gun&serviceName=grpc#Sword-saint69
