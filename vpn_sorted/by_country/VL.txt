@@ -1,3 +1,2 @@
-vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?encryption=none&fp=random&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc#Sword-saint69
-vless://b7041ebe-3741-40ff-ab3b-882938e5bf66@5.182.5.80:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=3DSD5ondzQXbGc_Ma4gu5JG9gTQWuQZbAVKF3wUQLTA&security=reality&sid=034f290aaf969949&sni=ca1.larchdock.com&type=raw#Sword-saint69
-vless://b7041ebe-3741-40ff-ab3b-882938e5bf66@94.26.248.68:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=hxMNTVQQwRN4I-ywpsqu4o-3NrjZLygqV8GaNpBWASw&security=reality&sid=89ca1b8e1b0bbc17&sni=sg1.larchdock.com&type=raw#Sword-saint69
+vless://37af0181-5598-4aad-a040-d926bcb65757@78.159.240.11:445?encryption=none&fp=ios&mode=gun&pbk=VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA&security=reality&serviceName=grpc&sni=passport.yandex.ru&type=grpc#Sword-saint69
+vless://625b079b-68be-4b12-9fcc-17e6b467c261@188.225.79.233:4443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=KIA2cXP0NCnJ3EuwRI4pPENSWhf17D_GJFaRetPfkEM&security=reality&sid=eb2d4d05fe8ae476&sni=eh.vk.ru&type=raw#Sword-saint69

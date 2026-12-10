@@ -1,3 +1,2 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.164.175.81:19999#Sword-saint69
-vless://06285b43-b428-4512-9e49-715154406d4a@87.76.164.4:443?flow=xtls-rprx-vision&security=reality&sni=lv-outgress.cdn.msemse.ru&fp=firefox&pbk=tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE&sid=f88163fb9c4da491#Sword-saint69
-vless://06285b43-b428-4512-9e49-715154406d4a@lv-outgress.cdn.msemse.ru:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE&security=reality&sid=f88163fb9c4da491&sni=lv-outgress.cdn.msemse.ru&type=tcp#Sword-saint69
+vless://17823914-74e8-4f73-ad2e-44ef77dcb128@91.224.86.230:443?flow=xtls-rprx-vision&security=reality&sni=brru.catneuro.su&fp=firefox&pbk=gHgaNAyoNAFQZwJak021k3JtZBduzHOH8MdMUNzlLxI&sid=23fe9e1e312e4a1e&encryption=none&type=tcp#Sword-saint69
