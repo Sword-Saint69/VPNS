@@ -1,11 +1,13 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#Sword-saint69
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#Sword-saint69
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=cloud-3ijg.sagereef.org&type=grpc#Sword-saint69
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?security=tls&sni=cloud-3ijg.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=/#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.31:443?sni=cloud-3ijg.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?alpn=h2&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#Sword-saint69
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?fp=firefox&security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#Sword-saint69
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&serviceName=mobile.api.Event&sni=pages-q2dd.sagereef.org&type=grpc#Sword-saint69
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?security=tls&sni=pages-q2dd.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=/#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.35:443?sni=pages-q2dd.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?encryption=none&type=grpc&security=tls&sni=shop-2pbd.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?security=tls&serviceName=mobile.api.Event&sni=shop-2pbd.sagereef.org&type=grpc#Sword-saint69
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?alpn=h2&security=tls&serviceName=mobile.api.Event&type=grpc#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?type=grpc&security=tls&fp=firefox&sni=shop-2pbd.sagereef.org&serviceName=mobile.api.Event#Sword-saint69

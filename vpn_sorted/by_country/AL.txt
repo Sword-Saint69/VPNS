@@ -5,3 +5,4 @@ ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUl
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQdjBwQ1lRcTMxazdFd2gySFlnSHJSalNEekJyQ01sK2hHMHBrQjJaK2hrPQ@130.49.189.158:43558#Sword-saint69
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkVENpVEZuei9QNU1kMkZTYUJCUUdoTzVCVXh6eGZFSzE1S1JyUjVkMUNrPQ@130.49.189.158:43558#Sword-saint69
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTplR0tEUXhmM1RDOWVabGV4N3VMbGg4MzRzSi8wMFp1QlFtbDNTTFQ3TStvPQ@130.49.189.158:43558#Sword-saint69
+vless://iCaYLyqSFgn5Nt@157.22.240.50:443?security=reality&encryption=none&pbk=XMvZvBbY8rIlWFNGB6IDzDOf-xBPm4737KN9weKltBc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ovhcloud.com&sid=f5bce2ac#Sword-saint69
