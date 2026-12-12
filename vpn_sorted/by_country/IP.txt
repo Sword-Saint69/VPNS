@@ -1,4 +1,8 @@
+vless://541b03bd-360c-4b0b-84be-0f49aa25ed4c@194.113.106.211:20115?type=grpc&security=tls&sni=multilocation.voskvpn.ru&serviceName=vosk-grpc&fp=firefox#Sword-saint69
+vless://541b03bd-360c-4b0b-84be-0f49aa25ed4c@194.113.106.211:20115?type=grpc&security=tls&sni=multilocation.voskvpn.ru&serviceName=vosk-grpc&fp=ios#Sword-saint69
 vless://6b08d5f8-26dc-4188-9367-08383530a4a2@40.80.94.58:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-fae2.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-fae2.shipzo.tech#Sword-saint69
 vless://781d1198-acd2-4aa9-a823-6452b469a330@40.80.94.58:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#Sword-saint69
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&alpn=h2&encryption=none&insecure=0&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru&fp=chrome#Sword-saint69
+vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?security=tls&alpn=h2&encryption=none&insecure=0&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru&fp=edge#Sword-saint69
 vless://a214d671-56eb-4064-ae03-94f84c1ff1ea@172.67.143.104:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-a214.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-a214.acq.lat#Sword-saint69
 vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@184.107.141.234:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev#Sword-saint69
