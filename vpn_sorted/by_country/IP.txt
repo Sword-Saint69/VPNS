@@ -1,6 +1,4 @@
 vless://6b08d5f8-26dc-4188-9367-08383530a4a2@40.80.94.58:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-fae2.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-fae2.shipzo.tech#Sword-saint69
 vless://781d1198-acd2-4aa9-a823-6452b469a330@40.80.94.58:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-f078.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-f078.shipzo.tech#Sword-saint69
-vless://daafa9d9-4780-44ab-828d-d31e04be0925@146.158.70.124:8443?flow=xtls-rprx-vision&security=reality&sni=rutube.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=5feceb66ffc8&fp=chrome#Sword-saint69
-vless://daafa9d9-4780-44ab-828d-d31e04be0925@146.158.70.124:8443?flow=xtls-rprx-vision&security=reality&sni=rutube.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=5feceb66ffc8&fp=firefox#Sword-saint69
-vless://daafa9d9-4780-44ab-828d-d31e04be0925@146.158.70.124:8443?flow=xtls-rprx-vision&security=reality&sni=rutube.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=5feceb66ffc8&fp=ios#Sword-saint69
-vless://daafa9d9-4780-44ab-828d-d31e04be0925@146.158.70.124:8443?flow=xtls-rprx-vision&security=reality&sni=rutube.ru&pbk=KEZ93Y9VgoirI18wIpcfS3z8I9GiaiFe-GKqGdEPMmg&sid=5feceb66ffc8&fp=qq#Sword-saint69
+vless://a214d671-56eb-4064-ae03-94f84c1ff1ea@172.67.143.104:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-a214.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-a214.acq.lat#Sword-saint69
+vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@184.107.141.234:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev#Sword-saint69
