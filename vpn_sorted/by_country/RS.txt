@@ -1,7 +1,3 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#Sword-saint69
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?path=%2F&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#Sword-saint69
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#Sword-saint69
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?security=tls&sni=static-7wpa.sagereef.org&alpn=h2&fp=firefox&type=grpc&serviceName=mobile.api.Event&path=/#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#Sword-saint69
 vless://b37be529-83c9-4851-a3cf-73d7d05bf308@45.130.125.76:8443?path=/&security=tls&encryption=none&insecure=0&host=drrfddgbv.turbooserver.net.tr&type=ws&allowInsecure=0&sni=drrfddgbv.turbooserver.net.tr#Sword-saint69
 vless://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@45.130.125.96:443?path=/tsghdws&security=tls&encryption=none&insecure=0&host=octopusss4.com&type=ws&allowInsecure=0&sni=octopusss4.com#Sword-saint69
