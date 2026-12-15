@@ -1,4 +1,4 @@
+vless://3eb28e94-7137-4597-9cc1-e54481ca1f52@136.234.44.21:443?flow=xtls-rprx-vision&security=reality&sni=nevelo737.lkfnvflknsdn.com&fp=qq&pbk=x910I7Wil3raynZ53xYCmpVny4HNz-0WVgQyTGqf-hE&sid=e9b480652b6411ea&encryption=none&type=tcp#Sword-saint69
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=chrome&security=tls#Sword-saint69
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?sni=static-7wpa.sagereef.org&alpn=h2&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#Sword-saint69
 vless://b37be529-83c9-4851-a3cf-73d7d05bf308@45.130.125.76:8443?path=/&security=tls&encryption=none&insecure=0&host=drrfddgbv.turbooserver.net.tr&type=ws&allowInsecure=0&sni=drrfddgbv.turbooserver.net.tr#Sword-saint69
 vless://fc965ad9-bdd7-4815-ad71-b39ec5972dc1@45.130.125.96:443?path=/tsghdws&security=tls&encryption=none&insecure=0&host=octopusss4.com&type=ws&allowInsecure=0&sni=octopusss4.com#Sword-saint69
