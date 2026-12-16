@@ -1,1 +1,1 @@
-vless://f6bb696a-3ac7-400b-add3-2ddf22b57501@111.88.82.28:29460?security=tls&sni=fr-12.piggyviggy.com&fp=firefox&type=xhttp&path=%2Fapi%2Fv3%2Fconnect&mode=auto&encryption=none#Sword-saint69
+vmess://eyJhZGQiOiIxNTguMTczLjI0Ny4xMzAiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTEzNzEiLCJwcyI6IlN3b3JkLXNhaW50NjkiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#Sword-saint69

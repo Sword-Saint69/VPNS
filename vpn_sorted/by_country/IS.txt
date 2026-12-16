@@ -1,1 +1,2 @@
-vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@213.218.160.100:443?encryption=none&security=tls&sni=vip.freevpn.cloudns.biz&fp=firefox&type=ws&host=vip.freevpn.cloudns.biz&path=%2F0bb8b560-b056-4245-8b9d-231a0a78c54b#Sword-saint69
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.133.192.254:19999#Sword-saint69
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.133.192.254:19999#Sword-saint69
