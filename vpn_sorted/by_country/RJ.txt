@@ -1,1 +1,1 @@
-vless://90157e25-cee1-4217-921e-91f300bc1a24@185.215.184.53:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=dvizhok.su&pbk=1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs&sid=428ef87fd47a3a32&type=tcp&headerType=none#Sword-saint69
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@5.253.176.70:19999#Sword-saint69
