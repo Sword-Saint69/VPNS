@@ -1,5 +1,5 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#Sword-saint69
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#Sword-saint69
-vless://1c19279c-0684-478c-8523-c2bb208a170e@185.86.145.254:36443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=8Wm7HmrEFFmPb1YBujIdnoV2ebynl1wBMJp_v2oiwiM&security=reality&sid=ce680883ad484149&sni=tse1.hat.onl&type=raw#Sword-saint69
+vless://06731db7-b1ad-4a23-98a2-a02c2a8b89af@87.242.127.51:12496?flow=xtls-rprx-vision&security=reality&sni=pl29.static-s3.org&fp=firefox&pbk=M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ&sid=8e9a2ce5d3aafcbd&encryption=none&type=tcp#Sword-saint69
 vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?encryption=none&security=reality&sni=87.242.95.122&fp=firefox&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08&type=grpc&mode=gun&authority=&serviceName=%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch#Sword-saint69
 vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJTd29yZC1zYWludDY5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Sword-saint69

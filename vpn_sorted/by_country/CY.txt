@@ -1,4 +1,1 @@
-vless://5d7b401c-78fa-4254-872e-6d42bf7e75ec@213.7.187.34:443?type=ws&path=%252Fpicture%252Flessons&host=v1n3.11676767.xyz&security=tls&sni=v1n3.11676767.xyz#Sword-saint69
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?encryption=none&security=tls&type=ws&sni=vlso5.1d.mom&host=vlso5.1d.mom&path=/socks5=888:888@hkip.1d.mom:1080#Sword-saint69
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?security=tls&type=ws&path=%2Ffp%3Dchrome&host=vlso5.1d.mom&packetEncoding=xudp&sni=vlso5.1d.mom&fp=chrome#Sword-saint69
 vless://ec8a65ad-aafc-4095-9b8c-ea10890ca629@154.92.9.46:443?path=/Javid-SHAH-KingRezaPahlavi/?ed=2560&security=tls&encryption=none&host=simorgh.hpcode.ir&fp=firefox&type=ws&sni=simorgh.hpcode.ir#Sword-saint69
