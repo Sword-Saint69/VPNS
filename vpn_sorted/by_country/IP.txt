@@ -1,1 +1,1 @@
-vless://34828cb8-369c-4aae-8814-24c2e4e60559@184.107.141.234:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-3482-web-9ec8daf9.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-3482-web-9ec8daf9.hosted.cumin.dev#Sword-saint69
+vless://bf4d05cd-d7b3-44c5-96d2-7588d771f6ec@184.107.141.234:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev#Sword-saint69
