@@ -1,1 +1,1 @@
-vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-1&security=tls&host=j8zyajexutxs.gdzliieyu01s.workers.dev&type=ws&fp=unsafe&sni=j8zyajexutxs.gdzliieyu01s.workers.dev#Sword-saint69
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?security=tls&type=ws&path=%2Fstream%2FPANEL_ZEUS%2F548f3d923efa%2Floc-1&host=j8zyajexutxs.gdzliieyu01s.workers.dev&packetEncoding=xudp&sni=j8zyajexutxs.gdzliieyu01s.workers.dev#Sword-saint69
