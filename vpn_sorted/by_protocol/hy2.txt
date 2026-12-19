@@ -11,7 +11,9 @@ hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1#Sword-sai
 hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152-69-231-175.liao.kdns.fr#Sword-saint69
 hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152.69.231.175#Sword-saint69
 hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?insecure=1&sni=speedtestmark.com#Sword-saint69
+hy2://781faa1a-7825-4f48-b9c2-85ef5752e5fe@141.0.187.113:8443?sni=speedtestmark.com&alpn=h3#Sword-saint69
 hy2://7afc60e328294e377a62701d4678e4d0@129.153.202.120:443?insecure=1&sni=www.bing.com#Sword-saint69
+hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1#Sword-saint69
 hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=off#Sword-saint69
 hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=www.bing.com#Sword-saint69
 hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?insecure=1#Sword-saint69
@@ -33,7 +35,6 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1&sni=127.0.0.1#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1&sni=160.187.100.109#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?insecure=1&sni=off#Sword-saint69
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@192.253.229.199:443?insecure=1&sni=vpn-hk-004.fastervpn.world#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%252525253a%252525252f%252525252ft.me%252525252fwangcai2%25252525e2%2525252589%25252525a1%25252525c6%2525252592%25252525c3%25252525a7#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?insecure=1&sni=https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525c3%252525b0%2525255cx9f%2525255cx87%252525c2%252525a8%252525c3%252525b0%2525255cx9f%2525255cx87%252525c2%252525b3#Sword-saint69
@@ -88,7 +89,7 @@ hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=https%253a%252f
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=off#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=t.me#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?insecure=1&sni=vk.com#Sword-saint69
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443/?insecure=1&sni=127.0.0.1#Sword-saint69
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443?insecure=1&sni=vpn-fr-001.fastervpn.world#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=127.0.0.1#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=css.rbxcdn.com#Sword-saint69
 hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?insecure=1&sni=google.com#Sword-saint69
@@ -105,7 +106,6 @@ hy2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&obfs-password=Hyste
 hy2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=vkvd127.mycdn.me#Sword-saint69
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@178.17.58.55:443?sni=de-tg.fastlanehosting.ru#Sword-saint69
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#Sword-saint69
-hy2://Qgzr9bt3Mk1I7JBPePZa1Q%3D%3D@8.209.253.145:16888?insecure=1&sni=8.209.253.145#Sword-saint69
 hy2://a1af96a453698e684a4837a5112cb1b2@129.153.220.80:443?insecure=1&sni=www.bing.com#Sword-saint69
 hy2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160?insecure=1&sni=www.bing.com#Sword-saint69
 hy2://b0917015b656b3dd2286b5633af0c5c1@31.57.248.176:50160?insecure=1&sni=www.bing.com%23%E9%A6%83%E5%9A%9F%E9%A6%83%E5%9A%A2%7Chk%7C%40wxgqlfx%7C147#Sword-saint69
@@ -127,10 +127,8 @@ hy2://capadm7792ee98%3AbcyrI3aUI0DywVcBD169DxfA@57.131.38.163:8444?sni=vpn.local
 hy2://capadm82c81367%3AgmjO3BFlQnteYcBo0zyvX4Vv@151.245.106.49:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=fk3DSQNLbIL0LtFl#Sword-saint69
 hy2://capadm846529de%3AfDltA44fHPR5OcTUeCTeZT0p@46.250.250.149:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=JnYmDvvdgxbxVLo7#Sword-saint69
 hy2://capadm912be8e6%3AIltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8445?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=BRSoROSPGCIHlaUB#Sword-saint69
-hy2://capadm912be8e6:IltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8445?obfs=salamander&obfs-password=BRSoROSPGCIHlaUB&insecure=1&sni=vpn.local#Sword-saint69
 hy2://capadmf1d2526a%3AIsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=NJGeudnh1XyVY5AB#Sword-saint69
 hy2://capadmf1d2526a%3AIsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8447?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=NJGeudnh1XyVY5AB#Sword-saint69
-hy2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435?insecure=1&sni=zaobasg.890718.xyz#Sword-saint69
 hy2://dca14e9f-0501-4b65-b740-b801c09fd80c@zaobasg.890718.xyz:16435?insecure=1&sni=zaobasg.890718.xyz#Sword-saint69
 hy2://dongtaiwang.com@198.247.124.187:23456?insecure=1&sni=off#Sword-saint69
 hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1#Sword-saint69
@@ -141,9 +139,10 @@ hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=www.bin
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1#Sword-saint69
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=google.com#Sword-saint69
 hy2://gf1%3Agfhysteria2024@185.156.44.99:443?insecure=1&sni=vk.com#Sword-saint69
-hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=5.129.235.85#Sword-saint69
+hy2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#Sword-saint69
 hy2://gf1%3Agfhysteria2024@66.94.121.46:443?insecure=1#Sword-saint69
 hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.147.2:43115?insecure=1&sni=www.microsoft.com#Sword-saint69
+hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1#Sword-saint69
 hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=%E2%80%A6#Sword-saint69
 hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=62.210.7.139#Sword-saint69
 hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=css.rbxcdn.com#Sword-saint69
