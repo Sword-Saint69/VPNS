@@ -1,5 +1,1 @@
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?encryption=none&security=tls&sni=vlso5.1d.mom&fp=chrome&type=ws&host=vlso5.1d.mom&path=%2F#Sword-saint69
-vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?encryption=none&security=tls&type=ws&sni=vlso5.1d.mom&host=vlso5.1d.mom&path=/socks5=888:888@hkip.1d.mom:1080#Sword-saint69
 vless://ec8a65ad-aafc-4095-9b8c-ea10890ca629@154.92.9.46:443?path=/Javid-SHAH-KingRezaPahlavi/?ed=2560&security=tls&encryption=none&host=simorgh.hpcode.ir&fp=firefox&type=ws&sni=simorgh.hpcode.ir#Sword-saint69
-vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&host=/?TELEGRAM---i10VPN&path=/&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&security=reality&sid=2d68a3ea032368b8&sni=fi.nepulsed.org&type=tcp#Sword-saint69
-vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?security=reality&encryption=none&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fi.nepulsed.org&sid=2d68a3ea032368b8#Sword-saint69
