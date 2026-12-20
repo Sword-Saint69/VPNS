@@ -1,3 +1,5 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptZmhxMWtkc3V5eTU1aW5x@51.77.144.182:8080#Sword-saint69
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.75:19999#Sword-saint69
+vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@188.225.84.213:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=pIcp1aQHV9D-R2SO8bNRTz3hp1ErytFxsSiX59Ys3Rs&security=reality&sid=8c0c9c38452f4c74&sni=ok.ru&type=raw#Sword-saint69
+vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&allowInsecure=0&sni=pl2.omgcloud.ru#Sword-saint69
+vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?encryption=none&security=reality&sni=87.242.95.122&fp=firefox&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08&type=grpc&mode=gun&authority=&serviceName=%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch#Sword-saint69
+vless://f3f81160-095b-4f80-9725-b6cbf75b2686@46.243.233.231:2096?security=reality&sni=id.vk.com&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&type=grpc&serviceName=vless-grpc-reality#Sword-saint69
 vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJTd29yZC1zYWludDY5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Sword-saint69
