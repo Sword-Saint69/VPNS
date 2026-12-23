@@ -1,1 +1,2 @@
-vless://58d6b786-7b67-47cc-8c86-1dc10bf3f844@178.160.229.116:443?flow=xtls-rprx-vision&security=reality&sni=page.reservps.online&fp=firefox&pbk=wxBAhNgGKmjVGUOAZZidsASnO8KswK2M5Zf_-r5GviU&sid=22e0ad446650ba37#Sword-saint69
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyY3ZocHZkZzR4N212YnBz@54.39.96.233:8080#Sword-saint69
+vless://8800cf1c-6a70-42e2-98e3-bf8308bacfbe@178.160.229.121:443?type=xhttp&security=reality&fp=firefox&pbk=1DFPjPAr5meUaXBdTX2WMZu9BWV39TXV5N36Ske6_A0&sid=a7df9e0cde3e1d79&sni=base.reservps.live&path=%2Fapi%2Fv1%2Ftiles&mode=packet-up&encryption=none#Sword-saint69
