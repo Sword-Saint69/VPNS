@@ -1,3 +1,5 @@
 vless://4054fdc2-ee80-4419-8a8e-d937df4719e2@78.159.250.199:443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=free.nalumi.site&fp=firefox&pbk=drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI#Sword-saint69
+vless://942c5d1d-5449-4f17-bd6f-88b21993e3e3@31.177.111.156:443?encryption=none&type=ws&security=tls&fp=firefox&alpn=http/1.1&path=/static/events/91b3d224a202/#Sword-saint69
+vless://a1c778c0-e423-44b0-9c4c-2bf890d25e79@zqrv8.guardora.pro:10026?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kookas.fi&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&sid=43dcff53849b81e6&fp=firefox#Sword-saint69
 vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?encryption=none&security=reality&sni=87.242.95.122&fp=firefox&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08&type=grpc&mode=gun&authority=&serviceName=%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch#Sword-saint69
-vless://ce8a8ed7-59ba-4e44-92a8-2bd5cab6d23d@188.225.81.176:443?flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=firefox&pbk=Mn0DIMKW6zu0_D3E1qKO7xMlIVZvB-rqO_-f7Le2vAs&sid=428ef87fd47a3a32#Sword-saint69
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=android&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#Sword-saint69
