@@ -1,2 +1,1 @@
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@151.123.187.190:443?security=reality&encryption=none&pbk=tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=al02.importmsk.org#Sword-saint69
-vless://507138da-7e9c-45e5-b72c-2afacab290a5@151.123.187.193:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=tApd-0KLGjOb1mUQcYJfMkvlI1av0mhva-yHkLji1BQ&security=reality&sid=&sni=al03.importmsk.org&type=tcp#Sword-saint69
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#Sword-saint69
