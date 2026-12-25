@@ -1,2 +1,2 @@
-vless://54a84681-99f5-4cff-b42a-832746b0877d@blog.cloudflare.com:443?alpn=http/1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#Sword-saint69
-vless://a214d671-56eb-4064-ae03-94f84c1ff1ea@172.67.143.104:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb-a214.acq.lat&fp=chrome&type=ws&allowInsecure=0&sni=wallweb-a214.acq.lat#Sword-saint69
+vless://c848f830-00f8-49dd-a287-9f16fe7e0911@my.kempekl.online:443?alpn=http%2F1.1&host=my.kempekl.online&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9&security=tls&sni=my.kempekl.online&type=ws&fp=edge#Sword-saint69
+vless://c848f830-00f8-49dd-a287-9f16fe7e0911@my.kempekl.online:443?alpn=http%2F1.1&host=my.kempekl.online&path=%2Fgateway%2Fv1%2Fws%2F4988a090b20f2c75aede7e1984d20ad9&security=tls&sni=my.kempekl.online&type=ws&fp=qq#Sword-saint69
