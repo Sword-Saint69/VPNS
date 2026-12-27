@@ -1,1 +1,1 @@
-vless://e332f028-d343-5b44-8016-b3130f39e133@81.208.170.142:1500?security=reality&encryption=none&pbk=VQxVgczORkbSNdDrkNOYs6zMBINpViztTKDuWCeQsVE&fp=random&type=grpc&sni=www.ebay.com&sid=775eb6408888248e#Sword-saint69
+vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?encryption=none&security=reality&sni=www.ubuntu.com&fp=chrome&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&sid=cd62f7ddf72a2dcc&type=tcp&headerType=none&insecure=0&flow=xtls-rprx-vision#Sword-saint69
