@@ -1,61 +1,324 @@
 {
-  "generated_at": "2026-12-27T15:25:18.280036+00:00",
+  "generated_at": "2026-12-27T20:43:57.905770+00:00",
   "total": 115,
-  "ok": 70,
-  "revived": 44,
-  "still_failed": 1,
+  "ok": 42,
+  "revived": 25,
+  "still_failed": 48,
   "revived_links": [
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/ss_configs.txt",
-    "https://gitcdn.link/repo/mobinsamadir/ivpn-servers/main/tested_configs/iran_ultra.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/vmess_configs.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/trojan_configs.txt",
+    "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Clash.yml",
+    "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/sing-box.yml",
     "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/all_extracted_configs.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/ssr_configs.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/V2Ray-Config-By-EbraSha.txt",
-    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/vless_configs.txt",
+    "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Surfboard.yml",
     "https://gitcdn.link/repo/iboxz/free-v2ray-collector/main/main/reality",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/4.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/6.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/1.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/7.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/8.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/3.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/5.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/10.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/9.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/14.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/15.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/17.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/13.txt",
+    "https://gitcdn.link/repo/ebrasha/free-v2ray-public-list/refs/heads/main/ssr_configs.txt",
     "https://gitcdn.link/repo/femboyenjoy/free-vless-VPN/refs/heads/main/vless.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/16.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/19.txt",
     "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/2.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/18.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/20.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/21.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/24.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/5.txt",
     "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/11.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/12.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/30.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/10.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/3.txt",
     "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/22.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/29.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/26.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/27.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/28.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/19.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/12.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/23.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/24.txt",
     "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/25.txt",
-    "https://gitcdn.link/repo/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vless.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/30.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/29.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/1.txt",
+    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/27.txt",
     "https://gitcdn.link/repo/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/trojan.txt",
-    "https://gitcdn.link/repo/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/shadowsocks.txt",
     "https://gitcdn.link/repo/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vmess.txt",
-    "https://gitcdn.link/repo/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/23.txt"
+    "https://gitcdn.link/repo/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/shadowsocks.txt"
   ],
   "still_failed_detail": [
+    {
+      "original": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/ss.txt",
+      "normalized": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/ss.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vmess.txt",
+      "normalized": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vmess.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/trojan_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/trojan_configs.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://github.com/mobinsamadir/ivpn-servers/blob/main/tested_configs/iran_ultra.txt",
+      "normalized": "https://raw.githubusercontent.com/mobinsamadir/ivpn-servers/main/tested_configs/iran_ultra.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/trojan.txt",
+      "normalized": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/trojan.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vless_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vless_configs.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vless.txt",
+      "normalized": "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vless.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vmess_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/vmess_configs.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/ss_configs.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/ss_configs.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/V2Ray-Config-By-EbraSha.txt",
+      "normalized": "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/refs/heads/main/V2Ray-Config-By-EbraSha.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/vless",
+      "normalized": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/vless",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/trojan",
+      "normalized": "https://raw.githubusercontent.com/iboxz/free-v2ray-collector/main/main/trojan",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://gh-proxy.org/https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/ClashMeta.yml",
+      "normalized": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/ClashMeta.yml",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/ShadowRocket.yml",
+      "normalized": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/ShadowRocket.yml",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/QX.yml",
+      "normalized": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/QX.yml",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
     {
       "original": "https://github.com/mobinsamadir/ivpn-servers/raw/refs/heads/main/tested_configs/iran_passed.txt",
       "normalized": "https://github.com/mobinsamadir/ivpn-servers/raw/refs/heads/main/tested_configs/iran_passed.txt",
       "reason": "404 (all mirrors failed): HTTP 404: <!DOCTYPE html>\n<html\n  lang=\"en\"\n  \n  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"\n  data-a11y-animated-images=\"system\" data-a11y-link-underlines=\"true\"\n  data-css-f",
       "http_status": 404
+    },
+    {
+      "original": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Surge.yml",
+      "normalized": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Surge.yml",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://gh-proxy.org/https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Surge.yml",
+      "normalized": "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/refs/heads/main/sub/Surge.yml",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/miraali1372/mirsub/main/subscription.txt",
+      "normalized": "https://raw.githubusercontent.com/miraali1372/mirsub/main/subscription.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/jafarm83/ConfigV2Ray/main/jafar.txt",
+      "normalized": "https://raw.githubusercontent.com/jafarm83/ConfigV2Ray/main/jafar.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_vmess.txt",
+      "normalized": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_vmess.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_trojan.txt",
+      "normalized": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_trojan.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_ru.txt",
+      "normalized": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_ru.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_chs.txt",
+      "normalized": "https://raw.githubusercontent.com/Areral/ScarletDevil/refs/heads/main/sub_chs.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/chaishpish/free_server_v2ray/main/@TFMTProto",
+      "normalized": "https://raw.githubusercontent.com/chaishpish/free_server_v2ray/main/@TFMTProto",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt",
+      "normalized": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/4.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/4.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/8.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/8.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/7.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/7.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/6.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/6.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/9.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/9.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/13.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/13.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/14.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/14.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/15.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/15.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/16.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/16.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/17.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/17.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/18.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/18.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/20.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/20.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/21.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/21.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/26.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/26.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/28.txt",
+      "normalized": "https://raw.githubusercontent.com/pie-with-jam/PulseProxy/raw/refs/heads/main/githubmirror/28.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt",
+      "normalized": "https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/dequar/deqwl/refs/heads/main/deray.txt",
+      "normalized": "https://raw.githubusercontent.com/dequar/deqwl/refs/heads/main/deray.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt",
+      "normalized": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/all.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt",
+      "normalized": "https://raw.githubusercontent.com/ninjastrikers/Nexus-nodes/main/configs/vless.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/candidates.json",
+      "normalized": "https://raw.githubusercontent.com/drmikecrypto/PulseConfigs/main/candidates.json",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vless.txt",
+      "normalized": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/splitted-by-protocol/vless.txt",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
+    },
+    {
+      "original": "https://raw.githubusercontent.com/imatixofficel/Scanner-matix/main/data/clean_ips.json",
+      "normalized": "https://raw.githubusercontent.com/imatixofficel/Scanner-matix/main/data/clean_ips.json",
+      "reason": "HTTP 503: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn r",
+      "http_status": 503
     }
   ]
 }
