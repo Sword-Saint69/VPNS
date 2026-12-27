@@ -1,1 +1,1 @@
-hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top#Sword-saint69
+hysteria2://5aa32d6c-5dd3-4fec-a680-7dcb78061207@45.150.38.245:443?sni=45.150.38.245&alpn=h3#Sword-saint69
