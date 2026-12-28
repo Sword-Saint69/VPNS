@@ -1,3 +1,1 @@
-vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=android#Sword-saint69
-vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome#Sword-saint69
-vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome#Sword-saint69
+vless://3b93bc6d-77c0-44d1-9f8d-f56b0c16e032@82.202.176.137:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=api-11.maxcdn.lc&type=grpc#Sword-saint69
