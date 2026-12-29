@@ -3,10 +3,9 @@ hy2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.1
 hy2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.217:58509#Sword-saint69
 hy2://3a702d4d1de4949005d8431220e040fb@152.67.75.161:443?insecure=1&obfs=salamander&obfs-password=c13f29db6a638ad2b211b9ce2669ef27&sni=www.bing.com#Sword-saint69
 hy2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1#Sword-saint69
+hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?insecure=1&sni=maps.google.com#Sword-saint69
 hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#Sword-saint69
 hy2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM&sni=hy2-kr.whuiy.xyz#Sword-saint69
-hy2://HowdyHysteria2023w0W@51.15.19.206:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=t.me#Sword-saint69
-hy2://HowdyHysteria2023w0W@hysteria.udpgw.com:8443?obfs=salamander&obfs-password=HysteriaHowdy&insecure=1&sni=sni-here.com%2523#Sword-saint69
 hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#Sword-saint69
 hy2://aa1277571258a76e3274aa6bb30e38aa@48.102.166.185:443?obfs=salamander&obfs-password=da46afcd70aee39439c6bfdafa387235#Sword-saint69
 hy2://b652305a-0c63-4527-8cb3-0ea582076124@23.82.99.162:2443?sni=dal3.freeguard.org#Sword-saint69
@@ -20,8 +19,4 @@ hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1#Swo
 hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=%E2%80%A6#Sword-saint69
 hy2://github.com%2FAlvin9999-newpac%2Ffanqiang@62.210.7.139:60111?insecure=1&sni=css.rbxcdn.com#Sword-saint69
 hy2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.247.105:47751?sni=api.push.apple.com&insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#Sword-saint69
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=8.211.175.236%2Cjp#Sword-saint69
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=off#Sword-saint69
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=off%252cjp#Sword-saint69
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=off%252cjp%252cjp#Sword-saint69
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=off%2Cjp%2Cjp%2Cjp#Sword-saint69
+hy2://oGV1YVfn2ukvQw9C@82.24.154.22:26516?insecure=1&sni=f3b21at.de23.hopnode.icu#Sword-saint69
