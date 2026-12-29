@@ -1,1 +1,1 @@
-vmess://eyJhZGQiOiIxNDcuOTAuMzEuOCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjEyNzAiLCJwcyI6IlN3b3JkLXNhaW50NjkiLCJzY3kiOiJhdXRvIiwic25pIjoieG1maGxweS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#Sword-saint69
+vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@31.77.30.169:8443?security=tls&sni=ee1.relayhub.icu&alpn=h2,http/1.1&fp=firefox&type=xhttp&path=/connect&mode=packet-up#Sword-saint69
