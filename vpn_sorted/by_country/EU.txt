@@ -1,2 +1,2 @@
 vless://00000000-0000-0001-0000-000000000000@185.189.195.19:443?security=tls&fp=chrome&sni=ktbglppbcjbtwbwidu.fcloudservices.site&type=tcp&headerType=none&path=%2F#Sword-saint69
-vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?encryption=none&security=reality&sni=87.242.95.122&fp=firefox&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08&type=grpc&mode=gun&authority=&serviceName=%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch#Sword-saint69
+vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@31.177.111.141:443?encryption=none&type=ws&security=tls&fp=firefox&alpn=http/1.1&path=/service/events/404a24ab3a2c/&host=31.177.111.141#Sword-saint69
