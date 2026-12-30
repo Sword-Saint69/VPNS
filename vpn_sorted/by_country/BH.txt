@@ -1,1 +1,1 @@
-vless://0c2f6be2-2152-412f-8919-fb6d5ebecb33@38.54.2.249:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI&sid=77c67b671efb02c2&encryption=none&type=tcp#Sword-saint69
+vless://0bb8b560-b056-4245-8b9d-231a0a78c54b@185.253.117.147:443?encryption=none&security=tls&sni=vip.freevpn.cloudns.biz&fp=firefox&type=ws&host=vip.freevpn.cloudns.biz&path=%2F0bb8b560-b056-4245-8b9d-231a0a78c54b#Sword-saint69
