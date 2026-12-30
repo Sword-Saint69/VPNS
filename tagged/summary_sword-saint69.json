@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-30T09:29:40.975868+00:00",
+  "generated_at": "2026-12-30T17:44:49.569767+00:00",
   "input": "vpn_sorted/all_dedupe.txt",
   "timeout": 3.0,
   "workers": 200,
-  "total": 23918,
-  "alive": 14194,
-  "dead": 9724,
-  "alive_rate": 59.34,
+  "total": 22669,
+  "alive": 12825,
+  "dead": 9844,
+  "alive_rate": 56.58,
   "by_protocol_alive": {
-    "hy2": 4,
-    "hysteria2": 19,
-    "ss": 5334,
-    "trojan": 448,
-    "vless": 8389
+    "hy2": 3,
+    "hysteria2": 17,
+    "ss": 4976,
+    "trojan": 400,
+    "vless": 7429
   },
   "by_protocol_dead": {
-    "?": 7878,
-    "hy2": 27,
-    "hysteria2": 199,
-    "ss": 1005,
-    "trojan": 211,
-    "tuic": 3,
-    "vless": 401
+    "?": 7916,
+    "hy2": 21,
+    "hysteria2": 190,
+    "ss": 1091,
+    "trojan": 228,
+    "tuic": 1,
+    "vless": 397
   }
 }
