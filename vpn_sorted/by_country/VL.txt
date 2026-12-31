@@ -1,4 +1,1 @@
-vless://22f49446-e983-4e3d-b1b9-684dd4b2907c@138.16.249.50:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=clip.buzz-client.ru&pbk=3J4Ahv49OwSDK4ptEc4MstzykfunO_XCCzqSXD7PaiI&sid=e1fb85587e099d6b&fp=chrome#Sword-saint69
-vless://22f49446-e983-4e3d-b1b9-684dd4b2907c@72.56.245.229:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=shot.beryzaryad.ru&pbk=PDuq6NlDigkL4FRDNK8S3fd_BUkbDR1uC434F6zGGRk&sid=ae749a470dff38fe&fp=chrome#Sword-saint69
-vless://cc762291-9400-426b-893d-c946555e8686@45.146.165.107:443?security=tls&sni=sub.veylr.org&alpn=http%2F1.1&type=ws&host=veylr.org&path=%2Fapi%2Fv2%2Fupdates&encryption=none&fp=safari#Sword-saint69
-vless://e680b3db-0157-46b3-a85e-de7a8c58f781@82.202.177.155:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-01.maxcdn.lc&type=grpc#Sword-saint69
+vless://17213fe7-767f-40ad-8012-71721994ecd3@5.178.85.33:443?encryption=none&flow=xtls-rprx-vision&fp=ios&security=tls&sni=vk.mensnewspaper.ru&type=raw#Sword-saint69
