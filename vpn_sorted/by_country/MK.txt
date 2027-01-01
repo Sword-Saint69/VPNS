@@ -1,1 +1,1 @@
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?alpn=h3&flow=xtls-rprx-vision&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&security=reality&sid=7f1e29593aa94ad1&sni=www.bing.com&type=tcp#Sword-saint69
+hysteria2://75d74301-ecd7-4869-8325-137e35119a83@31.59.83.175:443?sni=mk-hy2.static-s3.org&alpn=h3#Sword-saint69
